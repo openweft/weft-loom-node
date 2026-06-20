@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/openweft/brand/main/social/weft-loom-node.png" alt="weft-loom-node" width="720"></p>
+
 # weft-loom-node
 
 Node.js compile/run sandbox for weft-loom (Node 22 + npm + build-essential). Consumed by [weft-loom-server](https://github.com/openweft/weft-loom-server) via weft-agent when a compile job picks this language.
